@@ -10,5 +10,12 @@ package siga;
  */
 public interface Conexao {
 
+    /**
+     * Abre a conexão com o banco do fornecedor.
+     *
+     * <p>Nas implementações atuais a abertura é só simulada com uma mensagem
+     * na tela; não existe controle de estado, ou seja, chamar duas vezes
+     * imprime a mensagem duas vezes e não existe um método para fechar.</p>
+     */
     void abrir();
 }
